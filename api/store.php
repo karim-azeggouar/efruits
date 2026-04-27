@@ -2,7 +2,15 @@
 session_start();
 include_once 'Panier.php';
 
-$p = $_SESSION['spanier'] ?? null;
+if (!isset($_SESSION['spanier'])) {
+    $_SESSION['spanier'] = new Panier();
+}
+
+if (!isset($_SESSION['sindice'])) {
+    $_SESSION['sindice'] = 0;
+}
+
+$p = $_SESSION['spanier'];
 ?>
 <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
 <HTML>
