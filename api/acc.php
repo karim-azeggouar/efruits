@@ -137,7 +137,7 @@
 
 <?php    
 
-     include_once './Panier.php';
+     include_once 'Panier.php';
 // action1 Authentification :
 
 if(!empty($_POST['action1']))

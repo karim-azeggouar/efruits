@@ -27,7 +27,7 @@
  <BODY>
       <?php      
      
-      include_once './Panier.php';
+      include_once 'Panier.php';
       
       
       session_start();
