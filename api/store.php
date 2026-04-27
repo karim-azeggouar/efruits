@@ -1,8 +1,11 @@
 <?php
-session_start();
 include_once 'Panier.php';
+session_start();
 
-if (!isset($_SESSION['spanier'])) {
+if (
+    !isset($_SESSION['spanier']) ||
+    !($_SESSION['spanier'] instanceof Panier)
+) {
     $_SESSION['spanier'] = new Panier();
 }
 
