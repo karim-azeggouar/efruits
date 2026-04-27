@@ -168,7 +168,8 @@ else{
     
     
     
-    header("Location:store.php");
+   echo "<script>window.location.href='store.php';</script>";
+exit;
     
 }
 
