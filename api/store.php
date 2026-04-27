@@ -1,3 +1,17 @@
+     <?php      
+     
+      include_once 'Panier.php';
+      
+      
+      session_start();
+      
+      
+      $p=$_SESSION['spanier'];
+      
+      
+    
+     ?>
+
 <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
 <HTML>
  <HEAD>
@@ -25,19 +39,7 @@
  </HEAD>
 
  <BODY>
-      <?php      
-     
-      include_once 'Panier.php';
-      
-      
-      session_start();
-      
-      
-      $p=$_SESSION['spanier'];
-      
-      
-    
-     ?>
+ 
   <!--    Entete      !-->
     <div class="container sticky-top">
   <header>
